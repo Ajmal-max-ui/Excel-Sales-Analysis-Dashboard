@@ -1,4 +1,4 @@
-Project overview<b>
+Project overview<br>
 Tools used: Microsoft Excel
 Key analysis: Revenue, Profit, Orders
 PivotTables and charts
