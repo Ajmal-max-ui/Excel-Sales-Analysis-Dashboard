@@ -1,5 +1,5 @@
-Project overview<br>
-Tools used: Microsoft Excel
-Key analysis: Revenue, Profit, Orders
-PivotTables and charts
+Project overview <br>
+Tools used: Microsoft Excel <br>
+Key analysis: Revenue, Profit, Orders <br>
+PivotTables and charts <br>
 Dashboard screenshot
